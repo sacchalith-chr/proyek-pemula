@@ -1,0 +1,11 @@
+# Environment
+.env
+
+# Catatan
+/catatan.md
+
+# Cache
+__pycache__/
+
+# VSCODE Settings
+.vscode/
